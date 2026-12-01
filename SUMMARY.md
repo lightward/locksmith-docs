@@ -159,6 +159,7 @@
 ## App Integrations
 
 * [Easy Appointment Booking](app-integrations/easy-appointment-booking.md)
+* [SparkLayer](app-integrations/sparklayer.md)
 
 ***
 
