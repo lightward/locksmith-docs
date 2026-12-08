@@ -43,7 +43,7 @@ In other words, the timer is always based on the _most recent_ Locksmith submiss
 To prevent this kind of thing, you can set up your codes/links so that they have limited uses (or even one use only). Check out the corresponding guides for more information on how to do that:
 
 * [Secret links](../../keys/secret-link-keys.md)
-* [Passcodes](../../keys/secret-link-keys.md)
+* [Passcodes](../../keys/passcode-keys.md)
 
 #### 5. When using the timeout feature, do not use the same passcodes or secret links as you are using in your key conditions that do not time out
 
