@@ -72,5 +72,5 @@ If turned ON, customers will be required to sign in. Then, once signed in, Locks
 Select **Remember for signed-in customers** to let Locksmith remember signed-in customers. It lets them in automatically next time.
 
 {% hint style="info" %}
-**Tip**: Have multiple Klaviyo lists that you want to check? You can add separate keys to represent each list you'd like to check. To do this, after creating your first key and closing the configuration popup, click the "+ Add another key" button, and you can do it all over again, selecting a different Klaviyo list.
+**Tip**: Have multiple Klaviyo lists that you want to check? You can add separate keys to represent each list you'd like to check. To do this, after creating your first key and closing the configuration popup, click the "+ Add key" button, and you can do it all over again, selecting a different Klaviyo list.
 {% endhint %}

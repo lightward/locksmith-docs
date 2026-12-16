@@ -49,13 +49,13 @@ More information on creating keys here:
 
 Locksmith gives you the flexibility to add multiple keys and logically combine them to create unique access scenarios.
 
-**OR** — Add another separate key to your lock by clicking _Add Another Key_. Keys connected by OR can individually open your lock, regardless of whether the other keys' conditions are met. A customer only needs to satisfy one condition to gain access.
+**OR** — Add another separate key to your lock by clicking _Add key_. Keys connected by OR can individually open your lock, regardless of whether the other keys' conditions are met. A customer only needs to satisfy one condition to gain access.
 
 You can tell you're looking at OR keys because there are **multiple key symbols**, each preceded by "Permit if the customer..." text.
 
 <figure><img src="../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
-**AND** — Add another condition to the _same_ key by clicking _+ add key condition_ below an existing condition. When conditions are connected by AND, **all** of them must be met before access is granted.
+**AND** — Add another condition to the _same_ key by clicking _Add key condition_ below an existing condition. When conditions are connected by AND, **all** of them must be met before access is granted.
 
 You can tell you're looking at AND conditions because there is **only one key symbol**, with each condition inset beneath it.
 
