@@ -39,9 +39,11 @@ Additionally, if you are a European resident we note that we are processing your
 
 ## Data Retention
 
-The App retains records describing your Shopify store and your ownership thereof, as provided by Shopify, for the purposes of recording your store's relationship with the App. These records are limited to your Shopify store name, [myshopify.com](http://myshopify.com/) subdomain, and the owner name and email address.
+The App retains records describing your Shopify store and your ownership thereof, as provided by Shopify, for the purposes of recording your store's relationship with the App. These records include your Shopify store name, [myshopify.com](http://myshopify.com/) subdomain, the owner name and email address, the names and email addresses of staff who open the App, your storefront password if you give it to the App, and your App settings, locks and keys.
 
-The App may temporarily store customer records for up to 5 minutes, for performance reasons.
+The App may temporarily store customer records for up to 10 minutes, for performance reasons. When the App receives a customer data erasure request from Shopify, it records that the request arrived, without the customer's details.
+
+The App's server logs, which include visitors' IP addresses, browser details and, for signed-in customers, their Shopify customer ID, are kept for about 7 days. Error reports, which can include the same details for requests that encounter an error, are kept for 180 days. Database backups are kept for 10 days.
 
 ## Changes
 
