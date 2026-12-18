@@ -44,7 +44,7 @@ Save the key, and you're all set. Those locations will be given access to your l
 \
 To make sure some locations _don't_ see your locked content, you'll use the same method.&#x20;
 
-Add your location(s) to the key like normal, but this time click the "invert" box in the lower left of the key box:&#x20;
+Add your location(s) to the key like normal, but this time check the "Invert" box beside the location condition (it shows while you're editing that condition):&#x20;
 
 <figure><img src="../.gitbook/assets/Screenshot 2025-03-20 at 5.02.53 PM.png" alt=""><figcaption></figcaption></figure>
 
