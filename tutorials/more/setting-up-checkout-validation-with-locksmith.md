@@ -7,6 +7,10 @@ description: >-
 
 # Setting up checkout validation with Locksmith
 
+{% hint style="warning" %}
+This page covers Locksmith's legacy Checkout Validations, which are only available to stores that already have these rules set up. For every other store, see [Enforcing locks at checkout](enforcing-locks-at-checkout.md).
+{% endhint %}
+
 {% hint style="info" %}
 Checkout validation is great for preventing unauthorized purchases — stopping bots, restricting high-demand products to approved customers, or enforcing wholesale/access rules at the point of sale.
 {% endhint %}
