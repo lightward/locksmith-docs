@@ -20,14 +20,11 @@ Hiding prices and add-to-cart buttons changes what the page shows. It doesn't st
 
 ### What closes the path
 
-**Checkout validation.** Locksmith can add a rule inside Shopify's checkout itself: products with a given tag can only be bought by a signed-in customer with a given tag. Because it runs in your store's checkout, it applies there however the cart was built. (Shopify decides which surfaces run checkout rules; point of sale, for one, doesn't.) [Setting up checkout validation](../../tutorials/more/setting-up-checkout-validation-with-locksmith.md)
+**Checkout enforcement.** Locksmith can carry a lock through to Shopify's checkout itself. When **Enforce at checkout** is on for a lock, Shopify refuses to sell the products it protects to any buyer who doesn't hold one of its keys, however the cart was built. (Shopify decides which surfaces run checkout rules; point of sale, for one, doesn't.) [Enforcing locks at checkout](../../tutorials/more/enforcing-locks-at-checkout.md)
 
-It works with tags only: product tags and customer tags. It can't see passcodes, secret links, input lists or dates directly, so your buyers need customer accounts.
+It works with a small set of key conditions: customer tag, customer signed in or not, and customer email. A lock is enforced at checkout only when every one of its keys uses those, and tag and email conditions need a signed-in buyer, so your buyers need customer accounts.
 
-**If your lock uses a passcode, a secret link, or another key condition that supports auto-tagging**, you can connect the two with [customer auto-tagging](how-do-i-know-which-customers-have-used-a-certain-key.md). When a signed-in customer opens the lock with that key, Locksmith adds a tag of your choice to their account, and a checkout validation rule can require that tag. Buyers still need accounts, but you don't have to tag them yourself: entering the passcode while signed in does it. Two things to know:
-
-* Auto-tagging only works for signed-in customers. Someone who enters the passcode as a guest gets into the page, but isn't tagged, so the checkout rule won't let them through.
-* The tag stays on the account. It doesn't come off when a passcode times out or a date window closes, so a rule that requires it keeps letting that customer through.
+**If your lock uses a passcode, a secret link, or another key condition checkout can't check**, that lock can't be enforced at checkout. It still protects its pages on your Online Store. [Customer auto-tagging](how-do-i-know-which-customers-have-used-a-certain-key.md) can at least show you which signed-in customers opened it, by adding a tag of your choice to their account.
 
 **If your buyers don't have accounts**, the storefront lock is the protection, and the routes above stay open. An app that reviews or cancels orders after they're placed can catch what gets through. Our [usage agreement](../../policies/usage-agreement.md) has more on what Locksmith can and can't cover.
 
