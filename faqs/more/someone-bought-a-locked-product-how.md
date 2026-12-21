@@ -22,7 +22,7 @@ Hiding prices and add-to-cart buttons changes what the page shows. It doesn't st
 
 **Checkout enforcement.** Locksmith can carry a lock through to Shopify's checkout itself. When **Enforce at checkout** is on for a lock, Shopify refuses to sell the products it protects to any buyer who doesn't hold one of its keys, however the cart was built. (Shopify decides which surfaces run checkout rules; point of sale, for one, doesn't.) [Enforcing locks at checkout](../../tutorials/more/enforcing-locks-at-checkout.md)
 
-It works with a small set of key conditions: customer tag, customer signed in or not, and customer email. A lock is enforced at checkout only when every one of its keys uses those, and tag and email conditions need a signed-in buyer, so your buyers need customer accounts.
+It works with a small set of key conditions: customer tag, customer signed in or not, and customer email. A lock is enforced at checkout only when every one of its keys uses those. Tag and email conditions are read from the buyer's customer account, so to let only certain buyers through, those buyers need to sign in. (Inverted conditions work the other way round: a guest passes them. The guide has the details.)
 
 **If your lock uses a passcode, a secret link, or another key condition checkout can't check**, that lock can't be enforced at checkout. It still protects its pages on your Online Store. [Customer auto-tagging](how-do-i-know-which-customers-have-used-a-certain-key.md) can at least show you which signed-in customers opened it, by adding a tag of your choice to their account.
 
