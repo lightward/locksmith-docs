@@ -14,6 +14,8 @@ When you use Locksmith to lock products or collections, your store remains eligi
 
 Product and collection locks remove locked products from Shop. Vendor and variant locks do not show the **Allow ... on the Shop channel** setting.
 
+A lock that's open to everyone leaves its products on Shop. If a lock's key uses the **always permit** condition (the usual way to [exclude content from another lock](../keys/more/excluding-content-from-locks.md)), Locksmith treats its products as unrestricted, so they stay on Shop. Products leave Shop only while a lock actually restricts who can see them.
+
 Locksmith can only remove products from Shop entirely. It cannot apply keys, manual locking, or price hiding inside Shop. Locksmith works through the merchant's theme.
 
 {% hint style="info" %}
