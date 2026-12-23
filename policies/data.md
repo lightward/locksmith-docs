@@ -41,6 +41,7 @@ All of our data is stored on encrypted volumes in the US.
 ### What Locksmith stores
 
 * We keep a copy of your shop's basic details (name, domain name, owner name, email address, Shopify account type, etc) for basic bookkeeping and support.
+* When you uninstall Locksmith, all of this is deleted 25 days later. We keep only a record that the deletion happened: your shop's Shopify ID, the dates involved, and your free trial's dates.
 * Lock and key configuration is stored exclusively on Locksmith's servers. This configuration is used to generate code to be inserted into your shop's theme (see "Manage your Online Store", above), but the configuration itself is stored on our end.
 * We may store temporary copies of your theme's files, to make any updates to those files as fast as possible.
 * For content protected by [server keys](https://docs.uselocksmith.com/article/206-server-keys) in [version v5](https://docs.uselocksmith.com/article/213-release-notes) exclusively, we may store a temporary copy of the content as viewed by the visitor. This content is never transmitted unencrypted. The temporary copy expires automatically, and is used only to speed up the visitor experience.

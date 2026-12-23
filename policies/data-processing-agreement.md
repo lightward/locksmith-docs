@@ -44,7 +44,7 @@ Where required by law and technically feasible, Lightward will help the customer
 
 ## 8. Deletion
 
-When the customer stops using Locksmith, Lightward will delete or return Personal Data according to the agreement unless the law requires us to keep it.
+When the customer stops using Locksmith, Lightward will delete or return Personal Data according to the agreement unless the law requires us to keep it. When the customer uninstalls Locksmith, Lightward deletes the data stored for their store 25 days later, within Shopify's 30-day requirement, keeping only a record that the deletion happened (the store's Shopify ID, the relevant dates, and the dates of its free trial).
 
 ## 9. Breach Notification
 

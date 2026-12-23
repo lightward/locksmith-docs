@@ -43,7 +43,9 @@ The App retains records describing your Shopify store and your ownership thereof
 
 The App may temporarily store customer records for up to 10 minutes, for performance reasons. When the App receives a customer data erasure request from Shopify, it records that the request arrived, without the customer's details.
 
-The App's server logs, which include visitors' IP addresses, browser details and, for signed-in customers, their Shopify customer ID, are kept for about 7 days. Error reports, which can include the same details for requests that encounter an error, are kept for 180 days. Database backups are kept for 10 days.
+When you uninstall the App, these records are kept for 25 days, so that a store that reinstalls in that time finds its settings as it left them. They are then deleted, usually within a day. What remains is a record of the deletion: your store's Shopify ID, when the App was uninstalled, when Shopify's request to erase your store's data arrived, when the deletion finished, and the dates of your free trial, so that a store that returns resumes the trial it had. It holds no store name, domain or email address. Stores uninstalled before December 2026 for which Shopify sent no erasure request are deleted after two years without activity instead.
+
+The App's server logs, which include visitors' IP addresses, browser details and, for signed-in customers, their Shopify customer ID, are kept for about 7 days. Error reports are kept for 180 days; since December 2026 they leave out visitors' IP addresses, customer IDs and email addresses. Database backups are kept for 10 days.
 
 ## Changes
 
