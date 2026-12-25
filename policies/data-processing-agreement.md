@@ -4,7 +4,7 @@ description: Lightward Data Processing Addendum (Locksmith)
 
 # Data Processing Agreement
 
-#### Last updated: 18 November 2025
+#### Last updated: 23 December 2026
 
 This Data Processing Addendum is part of the agreement between Lightward and the customer who uses our services.
 
@@ -54,15 +54,15 @@ Lightward will notify the customer without undue delay if we become aware of a P
 
 ### Sub-Processors for Locksmith
 
-### Last updated: 20 November 2026
+### Last updated: 25 December 2026
 
 Lightward works with a small group of trusted service providers to operate Locksmith. These companies may process limited Personal Data as part of providing the service.
 
 **Infrastructure & Hosting**
 
-* Fly.io — application hosting
-* crunchybridge — Storage, hosting, retrieval, backup, replication, and transmission of data
-* Redis Ltd (Redis Cloud) — application cache and background job queue
+* Fly.io — application hosting (US: Ashburn, Virginia)
+* crunchybridge — Storage, hosting, retrieval, backup, replication, and transmission of data (US: AWS us-east-1, Virginia; encrypted at rest with AES-256, connections over TLS 1.2 or higher)
+* Redis Ltd (Redis Cloud) — application cache and background job queue (US: us-east-1, Virginia)
 
 **Platform Integrations**
 
@@ -70,8 +70,8 @@ Lightward works with a small group of trusted service providers to operate Locks
 
 **Monitoring**
 
-* Rollbar, Inc. — error monitoring and diagnostics
-* New Relic, Inc. — application performance monitoring and diagnostics
+* Rollbar, Inc. — error monitoring and diagnostics (US, on Google Cloud)
+* New Relic, Inc. — application performance monitoring and diagnostics (US region)
 * Cronitor — scheduled job monitoring
 
 **Customer Support**
