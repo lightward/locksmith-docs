@@ -9,7 +9,7 @@ description: >-
 Locksmith allows you to check for a purchase of a specific product and _only_ grant access to your locked content if an applicable purchase has been made.
 
 {% hint style="warning" %}
-This key condition can only account for a customer's latest 50 orders (and in some cases only the latest 25). Learn more about this in the [Limitations](has-purchased.md#limitations) section.
+This key condition can only account for a customer's latest 50 orders (and in some cases only the latest 20). Learn more about this in the [Limitations](has-purchased.md#limitations) section.
 {% endhint %}
 
 {% hint style="info" %}
@@ -93,9 +93,9 @@ On its own, the inverted "_**unless**_ the customer has purchased..." key will g
 
 ## Limitations
 
-This key condition can only account for the 50 most recent orders for the current customer. In some cases, it can only account for the most recent 25 orders instead.
+This key condition can only account for the 50 most recent orders for the current customer. In some cases, it can only account for the most recent 20 orders instead.
 
-The stricter 25-order limit comes into play when a customer navigates to a URL that includes a page number, e.g. a URL with "?page=2" in it. This is because a page number in the URL limits Locksmith's ability to ask Shopify for the maximum number of orders possible (i.e. 50), leaving Locksmith to work with the default number of orders (i.e. 25).
+The stricter 20-order limit comes into play when a customer navigates to a URL that includes a page number, e.g. a URL with "?page=2" in it. This is because a page number in the URL limits Locksmith's ability to ask Shopify for the maximum number of orders possible (i.e. 50), leaving Locksmith to work with the default number of orders (i.e. 20).
 
 {% hint style="info" %}
 To work around this limit, consider setting up your Shopify store to auto-tag customers according to their order history. These customer tags can then be used in new Locksmith keys which grant access based on those tags.

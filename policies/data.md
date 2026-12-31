@@ -16,13 +16,29 @@ Each of these permissions has a purpose. Let's review them:
 
 This is a required permission for every Shopify app. It allows us to identify your store.
 
-### View products
+### Manage products
 
-We use this permission to allow you to search for and protect your products and collections.
+We use this permission to allow you to search for and protect your products and collections, and to keep metafields on them that record which locks apply, hide them from sitemaps when you ask for that, and keep locked products off the Shop channel.
+
+### Manage pages and blogs
+
+We use this permission to allow you to search for and protect your pages, blogs, and blog posts, and to keep a metafield on them that records which locks apply.
+
+### View publications and languages
+
+We use these permissions to see what is published to your Online Store, and which languages your store uses.
 
 ### Manage orders
 
 This permission is _only_ requested when you've elected to have Locksmith remove its metadata from your orders – which is only relevant when using certain types of key conditions. For more about this, see [Why is Locksmith adding information to my orders?](../faqs/more/why-is-locksmith-adding-information-to-my-orders.md).
+
+### Manage checkout and payment customizations
+
+These permissions are _only_ requested when you turn on the features that need them: checkout enforcement (or checkout validations), and hiding payment methods.
+
+### View translations
+
+This permission is _only_ requested when your store uses more than one language and has a variant lock. We use it to read the translated names of your product options.
 
 ### Manage customers
 

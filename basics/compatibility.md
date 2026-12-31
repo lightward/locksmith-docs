@@ -12,7 +12,7 @@ Shopify's policies prohibit the use of password control and age verification app
 
 When you use Locksmith to lock products or collections, your store remains eligible to display on Shop. By default, Locksmith removes locked products from Shop using a product metafield.
 
-Product and collection locks remove locked products from Shop. Vendor and variant locks do not show the **Allow ... on the Shop channel** setting.
+Locks on products, collections, product tags, vendors, and the entire store remove locked products from Shop. A collection lock does this only while it protects the products in the collection. Variant locks don't remove anything from Shop, and don't show the **Allow ... on the Shop channel** setting.
 
 A lock that's open to everyone leaves its products on Shop. If a lock's key uses the **always permit** condition (the usual way to [exclude content from another lock](../keys/more/excluding-content-from-locks.md)), Locksmith treats its products as unrestricted, so they stay on Shop. Products leave Shop only while a lock actually restricts who can see them.
 
@@ -25,11 +25,9 @@ If you want those products to stay visible on Shop, open the lock's **Advanced s
 <figure><img src="../.gitbook/assets/ShopAppIncludeSettingDisabled .png" alt="A checkbox labeled &#x27;Allow products in this collection on the Shop channel&#x27; in Locksmith&#x27;s Advanced settings. The checkbox is unchecked. The description reads: &#x27;Locksmith cannot enforce its access conditions on the Shop channel, so locked products are removed from the Shop channel via a product metafield that we automatically keep in sync. Use this setting to explicitly allow products in this collection to remain visible in the Shop channel."><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
-Locksmith can only manage visibility in the Shop app at the **product level**. Products locked by product and collection locks will automatically be removed from the Shop app. However, **variants** locked by variant locks will still be purchasable in the Shop app. It is therefore your responsibility to manage desired visibility for your variants in the Shop app.
+Locksmith can only manage visibility in the Shop app at the **product level**. Products locked by product, collection, product tag, vendor, and entire store locks will automatically be removed from the Shop app. However, **variants** locked by variant locks will still be purchasable in the Shop app. It is therefore your responsibility to manage desired visibility for your variants in the Shop app.
 {% endhint %}
 
-For **vendor locks**, you can use a collection lock instead. Create an automated collection that filters by vendor, then lock that collection. Collection locks remove products from Shop. See Shopify's current collection guide: [https://help.shopify.com/en/manual/products/collections/create-collection](https://help.shopify.com/en/manual/products/collections/create-collection).\
-\
 **Variant Locks and the Shop App**
 
 Locksmith’s variant-level locks don’t automatically remove locked variants from the Shop app, as the app manages visibility at the product level. While Locksmith adds a metafield to exclude locked products or collections from the Shop app, Shopify doesn’t support sales channel visibility controls for individual variants.
