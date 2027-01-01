@@ -31,7 +31,7 @@ This is an example of a simple redirect script:
 The only thing you'll need to change is the exact URL. Use the full URL whenever possible (as opposed to partial URLs).
 
 {% hint style="warning" %}
-**Make sure your visitors can open the page you're sending them to.** If a lock shows them this same message on that page too, the page will send them to itself and reload over and over. This is easy to miss with a lock on your entire store, because it covers every page, including the one you're redirecting to.
+**Make sure your visitors can open the page you're sending them to.** If a lock shows them this same message on that page too, the page will send them to itself and reload over and over. This is easy to miss with a lock on your entire store, because it usually covers the page you're redirecting to as well. (Some pages, like your home page, can be left out in that [lock's settings](../../basics/creating-locks.md).)
 
 To keep that page open to everyone, give it a lock of its own with the "always permit" key condition. Here's how: [Excluding content from locks](../../keys/more/excluding-content-from-locks.md).
 {% endhint %}
