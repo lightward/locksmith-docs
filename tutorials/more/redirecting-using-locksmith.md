@@ -36,7 +36,7 @@ The only thing you'll need to change is the exact URL. Use the full URL whenever
 To keep that page open to everyone, give it a lock of its own with the "always permit" key condition. Here's how: [Excluding content from locks](../../keys/more/excluding-content-from-locks.md).
 {% endhint %}
 
-In Locksmith, this will look something like the following:
+In the "Messages" area, the redirect script will look something like the following:
 
 ![](<../../.gitbook/assets/Screen Shot 2022-08-09 at 1.52.05 PM.png>)
 
