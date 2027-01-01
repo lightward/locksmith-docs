@@ -30,6 +30,12 @@ This is an example of a simple redirect script:
 
 The only thing you'll need to change is the exact URL. Use the full URL whenever possible (as opposed to partial URLs).
 
+{% hint style="warning" %}
+**Make sure your visitors can open the page you're sending them to.** If a lock shows them this same message on that page too, the page will send them to itself and reload over and over. This is easy to miss with a lock on your entire store, because it covers every page, including the one you're redirecting to.
+
+To keep that page open to everyone, give it a lock of its own with the "always permit" key condition. Here's how: [Excluding content from locks](../../keys/more/excluding-content-from-locks.md).
+{% endhint %}
+
 In Locksmith, this will look something like the following:
 
 ![](<../../.gitbook/assets/Screen Shot 2022-08-09 at 1.52.05 PM.png>)
