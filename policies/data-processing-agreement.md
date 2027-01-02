@@ -54,7 +54,7 @@ Lightward will notify the customer without undue delay if we become aware of a P
 
 ### Sub-Processors for Locksmith
 
-### Last updated: 25 December 2026
+### Last updated: 2 January 2027
 
 Lightward works with a small group of trusted service providers to operate Locksmith. These companies may process limited Personal Data as part of providing the service.
 
@@ -63,6 +63,7 @@ Lightward works with a small group of trusted service providers to operate Locks
 * Fly.io — application hosting (US: Ashburn, Virginia)
 * crunchybridge — Storage, hosting, retrieval, backup, replication, and transmission of data (US: AWS us-east-1, Virginia; encrypted at rest with AES-256, connections over TLS 1.2 or higher)
 * Redis Ltd (Redis Cloud) — application cache and background job queue (US: us-east-1, Virginia)
+* Postmark (ActiveCampaign, LLC) — delivery of the emails Locksmith sends to merchants, such as trial and billing notices
 
 **Platform Integrations**
 
