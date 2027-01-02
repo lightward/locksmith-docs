@@ -48,6 +48,17 @@ Don't see the **At checkout…** section? Check that **Enable checkout validatio
 
 Checkout enforcement happens in Shopify's checkout, not in your theme, so it isn't limited to your Online Store. A buyer who reaches Shopify's checkout from another sales channel needs one of the lock's keys too.
 
+### What Shopify doesn't support
+
+Shopify lists some kinds of sale as [not supported for checkout validation](https://shopify.dev/docs/api/functions/latest/cart-and-checkout-validation), which is what enforcing a lock at checkout uses:
+
+* Pre-orders and "try before you buy", when they're sold through a [purchase option](https://shopify.dev/docs/apps/build/purchase-options/deferred)
+* Subscriptions
+* Point of Sale
+* Edits to an existing order
+
+Don't rely on **Enforce at checkout** for these. If you use a pre-order app, ask its developer whether it sells through a purchase option or as an ordinary purchase.
+
 ## Which locks can be enforced
 
 Checkout enforcement works for locks on:
