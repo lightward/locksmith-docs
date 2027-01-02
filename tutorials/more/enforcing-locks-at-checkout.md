@@ -53,7 +53,7 @@ Checkout enforcement happens in Shopify's checkout, not in your theme, so it isn
 Shopify lists some kinds of sale as [not supported for checkout validation](https://shopify.dev/docs/api/functions/latest/cart-and-checkout-validation), which is what enforcing a lock at checkout uses:
 
 * Pre-orders and "try before you buy", when they're sold through a [purchase option](https://shopify.dev/docs/apps/build/purchase-options/deferred)
-* Subscriptions
+* Subscriptions (Shopify says "recurring orders")
 * Point of Sale
 * Edits to an existing order
 
